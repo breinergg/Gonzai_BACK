@@ -50,6 +50,7 @@ public class LoteLineaDto
     public int ProductoVarianteId { get; set; }
     public int ProductoId { get; set; }
     public string ProductoNombre { get; set; } = string.Empty;
+    public string? Marca { get; set; }
     public string VarianteNombre { get; set; } = string.Empty;
     public string? Talla { get; set; }
     public string? Color { get; set; }

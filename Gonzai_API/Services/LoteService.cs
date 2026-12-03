@@ -134,6 +134,7 @@ public class LoteService : ILoteService
                 ProductoVarianteId       = variante.Id,
                 ProductoId               = variante.ProductoId,
                 ProductoNombre           = variante.Producto.Nombre,
+                Marca                    = variante.Producto.Marca,
                 VarianteNombre           = variante.NombreCompleto,
                 Talla                    = variante.Talla,
                 Color                    = variante.Color,
